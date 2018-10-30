@@ -1,3 +1,4 @@
+```
 Question: Create a sample node webapp with below details
 - 2 Front end servers behind a load balancer - generate just the views i.e. html/css/js
 - 2 Back end servers behind a load balancer - generate json output (optional can do a db query)
@@ -8,17 +9,17 @@ Question: Create a sample node webapp with below details
  2. Architecture diagram
 - Give detailed steps of the setup
 - Divide in sections as needed
-
+```
 -------
 
-**Index**
-VPC setup
-  Subnets setup
-  Routing table
-  Internet gateway
-FrontEnd setup
-BackEnd setup
-Load balancers
-Auto Scale
-Route53/DNS
+* **Index**
+* VPC setup   
+    -- Subnets setup  
+    -- Routing table  
+    -- Internet gateway    
+* FrontEnd setup
+* BackEnd setup
+* Load balancers
+* Auto Scale
+* Route53/DNS
 
