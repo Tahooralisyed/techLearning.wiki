@@ -15,11 +15,24 @@ Question: Create a sample node webapp with below details
 * **Index**
 * VPC setup   
     -- Subnets setup  
-    -- Routing table  
-    -- Internet gateway    
+    -- Internet gateway   
+    -- Routing table    
 * FrontEnd setup
 * BackEnd setup
 * Load balancers
 * Auto Scale
 * Route53/DNS
+----------------------------------------------------
+# VPC Setup
+ --GOTO VPC Dashboard
+ --Create new VPC,Add NameTag to it,give IPv4 CIDR block range,select yes createbutton
+## Internet gateway
+   -- Select Create internet gateway,Add NameTag to it,Attach Internet gateway to VPC
+## Subnets Setup
+  --Select CreateNew Subnet,Add NameTag,Select VPC,select Availability Zone,IPv4 CIDR block,create subnet
+  --Select Route-Table,Add NameTag and Select VPC and create Route-table,Associate subnet with Route-table,Add Internet Gateway to routes
+  **Poionts to add **
+1 Create NewSubnet in Each Availability zone 
+2 Each Availability zone can have multiple Subnets
+
 
