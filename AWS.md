@@ -34,9 +34,9 @@ Question: Create a sample node webapp with below details
 * Create 2 Route-Tables,Add NameTag and Select VPC and create Route-table,Associate subnets with Route-table,Add Internet 
 Gateway to routes
 
-**Poionts to add **
-1 Create New Subnet in Each Availability zone 
-2 Each Availability zone can have multiple Subnets
+**Points to add**
+ * Create New Subnet in Each Availability zone 
+ * Each Availability zone can have multiple Subnets
 
 # FrontEnd setup
   * Launch 2 ec2 instances
@@ -50,15 +50,15 @@ Gateway to routes
 
 # LoadBalancer for FrontEnd(ELB)
  * Create Loadbalancer for frontend
- * Add Availability Zone to frontend ELB.
+ * Add Availability Zones to frontend ELB.
  * Select/Create Security Group
  * Register FrontEnd Instances in frontend ELB.
 
 # LoadBalancer for BackEnd(ELB)
   * Create Loadbalancer for backend
-  * Add Availability Zone to backend ELB.
+  * Add Availability Zones to backend ELB.
   * Select/Create Security Group
-  * Register FrontEnd Instances in backend ELB.
+  * Register BacktEnd Instances in backend ELB.
   
 
 
