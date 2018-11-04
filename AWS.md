@@ -24,15 +24,43 @@ Question: Create a sample node webapp with below details
 * Route53/DNS
 ----------------------------------------------------
 # VPC Setup
- --GOTO VPC Dashboard
- --Create new VPC,Add NameTag to it,give IPv4 CIDR block range,select yes createbutton
+ * GOTO VPC Dashboard
+ * Create new VPC,Add NameTag to it,give IPv4 CIDR block range,select yes createbutton
 ## Internet gateway
-   -- Select Create internet gateway,Add NameTag to it,Attach Internet gateway to VPC
+   * Select Create internet gateway,Add NameTag to it,Attach Internet gateway to VPC
 ## Subnets Setup
-  --Select CreateNew Subnet,Add NameTag,Select VPC,select Availability Zone,IPv4 CIDR block,create subnet
-  --Select Route-Table,Add NameTag and Select VPC and create Route-table,Associate subnet with Route-table,Add Internet Gateway to routes
-  **Poionts to add **
-1 Create NewSubnet in Each Availability zone 
+* Create 2 New public Subnets for Frontend ,Select VPC,select Availability Zone,IPv4 CIDR block,create subnet
+* Create 2 New private Subnets for Backend ,Select VPC,select Availability Zone,IPv4 CIDR block,create subnet
+* Create 2 Route-Tables,Add NameTag and Select VPC and create Route-table,Associate subnets with Route-table,Add Internet 
+Gateway to routes
+
+**Poionts to add **
+1 Create New Subnet in Each Availability zone 
 2 Each Availability zone can have multiple Subnets
+
+# FrontEnd setup
+  * Launch 2 ec2 instances
+  * Add those instances in respective public subnets 
+  * Install Web server in ec2 instances 
+
+# BackEnd setup
+  * Launch 2 ec2 instances
+  * Add those instances in respective private subnets 
+  * Install server in ec2 instances 
+
+# LoadBalancer for FrontEnd(ELB)
+ * Create Loadbalancer for frontend
+ * Add Availability Zone to frontend ELB.
+ * Select/Create Security Group
+ * Register FrontEnd Instances in frontend ELB.
+
+# LoadBalancer for BackEnd(ELB)
+  * Create Loadbalancer for backend
+  * Add Availability Zone to backend ELB.
+  * Select/Create Security Group
+  * Register FrontEnd Instances in backend ELB.
+  
+
+
 
 
