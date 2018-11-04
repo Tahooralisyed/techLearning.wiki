@@ -39,12 +39,14 @@ Gateway to routes
  * Each Availability zone can have multiple Subnets
 
 # FrontEnd setup
-  * Launch 2 ec2 instances
+  * Launch ec2 intance,run [frontend install script](https://gist.github.com/Tahooralisyed/7582c5bbec862e1afe64b4bb5984437e),Create AMI with name Frontend-AMI 
+  * Launch 2 ec2 instances with Frontend AMI
   * Add those instances in respective public subnets 
   * Install Web server in ec2 instances 
 
 # BackEnd setup
-  * Launch 2 ec2 instances
+  *Launch ec2 intance,run [Backend install script](https://gist.github.com/Tahooralisyed/6702eacfe3f87740470bf2febe8dd929),Create AMI with name Backend-AMI 
+  * Launch 2 ec2 instances with Backend-AMI
   * Add those instances in respective private subnets 
   * Install server in ec2 instances 
 
